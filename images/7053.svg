@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090909"/><stop offset=".55" stop-color="#4a1717"/><stop offset="1" stop-color="#b9a1a1"/></linearGradient></defs>
+  <rect width="800" height="1200" fill="url(#b)"/>
+  <circle cx="400" cy="520" r="220" fill="#15100f" opacity=".9"/>
+  <circle cx="400" cy="480" r="155" fill="#d6aeb0" opacity=".45"/>
+  <text x="400" y="150" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="38">YOU ARE CORDIALLY INVITED</text>
+  <text x="400" y="330" text-anchor="middle" fill="#d7b56d" font-family="Georgia" font-size="112" font-style="italic">Shaniqua</text>
+  <text x="400" y="410" text-anchor="middle" fill="#f3dfaa" font-family="Georgia" font-size="92">TURNS 18</text>
+  <text x="400" y="1010" text-anchor="middle" fill="#fff" font-family="Georgia" font-size="38">SATURDAY • 26 DECEMBER 2026</text>
+  <text x="400" y="1070" text-anchor="middle" fill="#f3dfaa" font-family="Georgia" font-size="30">At 6:00 PM</text>
+</svg>
